@@ -1,4 +1,4 @@
-# GNSS Synthesizer — Обработка сигналов GPS 
+# GNSS Synthesizer — Генерация искусственных сигналов GNSS
 
 (Moved from cuda_sdr)
 
